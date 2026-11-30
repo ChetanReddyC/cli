@@ -1,0 +1,1 @@
+create a markdown file at docs/red.md with a paragraph about the colour red. Do not ask for confirmation, just make the change.
