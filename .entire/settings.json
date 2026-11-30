@@ -1,0 +1,6 @@
+{
+  "commit_linking": "always",
+  "enabled": true,
+  "log_level": "debug",
+  "telemetry": false
+}
