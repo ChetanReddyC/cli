@@ -1,0 +1,23 @@
+{
+  "cli_version": "0.13.6-main.ff520e5e69c9",
+  "checkpoint_id": "01M9MYRE8WD8Y1KC7JAN7DD6XB",
+  "strategy": "manual-commit",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "cmd/entire/cli/strategy/zz_independent_condensed_resume_test.go",
+    "cmd/entire/cli/strategy/zz_strict_condensed_resume_test.go"
+  ],
+  "sessions": [
+    {
+      "metadata": "/0/metadata.json",
+      "prompt": "/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 212263,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 11413248,
+    "output_tokens": 25069,
+    "api_call_count": 92
+  }
+}
