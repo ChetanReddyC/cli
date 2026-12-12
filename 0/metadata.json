@@ -1,0 +1,49 @@
+{
+  "cli_version": "0.13.6-main.ff520e5e69c9",
+  "checkpoint_id": "01M9N2RPV38136SCRHK6GHC6ZQ",
+  "session_id": "01a269ea-4ea2-7ec1-9782-ba3caf6e420c",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-12T12:13:45.3263204Z",
+  "branch": "codex/3351-preserve-turn-history",
+  "checkpoints_count": 1,
+  "save_step_count": 1,
+  "files_touched": [
+    "cmd/entire/cli/strategy/manual_commit_finalize_deadline_test.go",
+    "cmd/entire/cli/strategy/manual_commit_finalize_history_test.go",
+    "cmd/entire/cli/strategy/manual_commit_hooks.go",
+    "cmd/entire/cli/strategy/phase_postcommit_test.go",
+    "docs/architecture/checkpoint-scenarios.md"
+  ],
+  "agent": "Codex",
+  "model": "gpt-6.3-astra",
+  "turn_id": "f1e8504d0c0f",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 1650,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 1300736,
+    "output_tokens": 475,
+    "api_call_count": 6
+  },
+  "session_token_usage": {
+    "input_tokens": 264710,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 34699904,
+    "output_tokens": 41279,
+    "api_call_count": 237
+  },
+  "redaction": {
+    "replacements": 43,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 46,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
