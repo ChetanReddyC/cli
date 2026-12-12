@@ -1,0 +1,15 @@
+hey once have a look into the PR this is our's acctually, "[https://github.com/entireio/cli/issues/3351](https://github.com/entireio/cli/issues/3351)"
+
+and u are already on this cli repo here locally, so first sync this repo to latest if it isnt!, and get back to me after the full proper understanding!
+
+---
+
+ok perfect then, lets fix this issue carefully without any edgecases lets do this steady split the the whole work into 2 commits and 2 prs for this fix go-ahead and fix that do verify thag carefully before thag both commits and pr's the fix acctually work and it doesn't break anything existing and after that confirmation go-ahead and raise those PR's u already have access for it!
+
+---
+
+yeah continue...
+
+---
+
+hey i guess we are overdoing, just do it
